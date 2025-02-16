@@ -1,9 +1,9 @@
-# GitHub Wiki Structure
+# LLM-Robot-Agents
 
 ## Home  
 - Introduction  
 - Project Goals  
-- Roadmap  
+- Roadmap
 
 ## Getting Started  
 - Installation Guide  
@@ -32,12 +32,13 @@
 - Testing Methodologies  
 - Debugging and Troubleshooting  
 
-## Contributing  
-- Contribution Guidelines  
-- Reporting Issues  
-- Feature Requests  
-
 ## References & Resources  
 - Papers and Articles  
 - External Tools and Libraries  
 - Related Projects  
+
+
+## ~Contributing~
+- ~Contribution Guidelines~
+- ~Reporting Issues~
+- ~Feature Requests~
