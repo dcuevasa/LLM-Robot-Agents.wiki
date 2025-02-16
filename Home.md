@@ -18,25 +18,31 @@ graph TD;
     end
 
     subgraph Pepper
-        B1[Set Up Pepper's Simulation] --> B2[Adapt SinfonIA framework for Multi-Pepper]
+        B1[Adapt SinfonIA framework for Multi-Pepper] --> B2[Set Up Pepper's Simulation]
         B2 --> B3[Test with 2 Peppers]
-        B3 -->|Join LAA| B4[Integrate LAA with Gazebo] 
-        B4 --> B5[Automate Task Generation]
-        B5 --> B6[Analyze Performance Metrics]
+    end
+
+    subgraph Pepper with LAA
+        B3 --> M1[Integrate LAA with Gazebo]
+        A5 --> M1[Integrate LAA with Gazebo]
+        M1 -->M2[Automate Task Generation]
+        M2 -->M3[Analyze Performance Metrics]
+        
     end
 
     subgraph NAO
         C1[Set Up NAO Simulation] --> C2[Adapt SinfonIA framework for NAO]
-        C2 -->|Join LAA| C3[Adapt LAA for NAO]
+        C2 --> C3[Adapt LAA for NAO]
     end
 
     subgraph Unitree G1 
         D1[Set Up G1 Simulation] --> D2[Adapt SinfonIA framework for G1]
-        D2 -->|Join LAA| D3[Adapt LAA for G1]
+        D2 --> D3[Adapt LAA for G1]
     end
 
     subgraph Joins
-        C3 -->|Join NAO & G1| J1[Compatibility Testing]
+        M3 -->J1[Compatibility Testing]
+        C3 --> J1[Compatibility Testing]
         D3 --> J1
         J1 --> J2[Compare Multi-Robot Performance]
     end
