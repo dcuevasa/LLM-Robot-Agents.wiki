@@ -5,10 +5,10 @@
 - Project Goals  
 - Roadmap
 
-## Getting Started  
-- Installation Guide  
-- Repository Structure  
-- Running the Project  
+## ~Getting Started~  
+- ~Installation Guide~  
+- ~Repository Structure~  
+- ~Running the Project~
 
 ## Technical Overview  
 - LAA Architecture Overview  
@@ -18,24 +18,19 @@
 
 ## Robots  
 - Pepper  
-- NAO  
-- Unitree G1  
+- ~NAO~  
+- ~Unitree G1~  
 
 ## Documentation  
 - Chosen LAA  
-- Other LAAs  
-- Cooperative Agents  
-- ROS Integration  
-
-## Development Process  
-- Feature Implementation Timeline  
-- Testing Methodologies  
-- Debugging and Troubleshooting  
+- ~Other LAAs~  
+- ~Cooperative Agents~  
+- ~ROS Integration~   
 
 ## References & Resources  
 - Papers and Articles  
-- External Tools and Libraries  
 - Related Projects  
+- ~External Tools and Libraries~  
 
 
 ## ~Contributing~
