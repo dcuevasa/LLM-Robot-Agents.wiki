@@ -11,21 +11,19 @@
 - ~Running the Project~
 
 ## [Technical Overview](https://github.com/dcuevasa/LLM-Robot-Agents/wiki/Technical-Overview)  
+### Chosen LAA
 - LAA Architecture Overview  
-- Code Generation Approach  
+- Code Generation Approach 
+- Cooperative Agents  
+- ROS Integration    
 - Simulation Setup (Gazebo)  
-- Testing and Evaluation  
+- Testing and Evaluation
+### ~Other LAAs~    
 
 ## Robots  
 - Pepper  
 - ~NAO~  
-- ~Unitree G1~  
-
-## [Documentation](https://github.com/dcuevasa/LLM-Robot-Agents/wiki/Documentation)  
-- Chosen LAA  
-- ~Other LAAs~  
-- ~Cooperative Agents~  
-- ~ROS Integration~   
+- ~Unitree G1~   
 
 ## [References & Resources](https://github.com/dcuevasa/LLM-Robot-Agents/wiki/References-&-Resources)  
 - Papers and Articles  
