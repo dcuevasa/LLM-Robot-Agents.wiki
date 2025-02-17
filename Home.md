@@ -65,8 +65,5 @@ A deep dive into the project's architecture, code structure, and methodologies.
 ### 🤖 Robots  
 Documentation for each robotic platform used in this project.  
 
-### 📄 Documentation  
-Details on the LAA approach, ROS integration, and other technical aspects.  
-
 ### ~🌍 Contributing~
 ~Guidelines for collaboration, issue reporting, and feature requests.~  
