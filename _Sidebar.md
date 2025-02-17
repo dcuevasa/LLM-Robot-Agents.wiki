@@ -10,7 +10,7 @@
 - ~Repository Structure~  
 - ~Running the Project~
 
-## Technical Overview  
+## [Technical Overview](https://github.com/dcuevasa/LLM-Robot-Agents/wiki/Technical-Overview)  
 - LAA Architecture Overview  
 - Code Generation Approach  
 - Simulation Setup (Gazebo)  
