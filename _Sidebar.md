@@ -27,7 +27,7 @@
 - ~Cooperative Agents~  
 - ~ROS Integration~   
 
-## References & Resources  
+## [References & Resources](https://github.com/dcuevasa/LLM-Robot-Agents/wiki/References-&-Resources)  
 - Papers and Articles  
 - Related Projects  
 - ~External Tools and Libraries~  
