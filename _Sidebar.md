@@ -18,12 +18,7 @@
 - ROS Integration    
 - Simulation Setup (Gazebo)  
 - Testing and Evaluation
-### ~Other LAAs~    
-
-## Robots  
-- Pepper  
-- ~NAO~  
-- ~Unitree G1~   
+### ~Other LAAs~     
 
 ## [References & Resources](https://github.com/dcuevasa/LLM-Robot-Agents/wiki/References-&-Resources)  
 - Papers and Articles  
