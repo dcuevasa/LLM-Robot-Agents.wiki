@@ -25,7 +25,17 @@ graph TD;
         D1 -->|Hardware Control| E1[Robot]
     end
 ```
+## LAA Architecture Integration with ROS
+The **LAA Architecture** integrates with an abstraction layer called the **Task Module**, which provides high-level functionality by generating abstracted task commands.
 
+Below the ****Task Module****, **ROS Noetic** is used as the communication framework, facilitating interactions between multiple specialized nodes:
+
+* Speech Node for voice-based interactions
+* Perception Node for sensor and vision processing
+* Manipulation Node for robotic arm control
+* Navigation Node for movement and path planning
+
+Each of these nodes communicates with a **ROS Driver**, which serves as the interface between the ROS system and the actual hardware. Finally, the **ROS Driver** directly controls the robot, executing commands and handling real-world interactions.
 
 
 ## Simulation Setup (Gazebo)
