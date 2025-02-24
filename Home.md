@@ -62,8 +62,5 @@ Everything you need to set up and run the project.
 ### 🏗️ Technical Overview  
 A deep dive into the project's architecture, code structure, and methodologies.  
 
-### 🤖 Robots  
-Documentation for each robotic platform used in this project.  
-
 ### ~🌍 Contributing~
 ~Guidelines for collaboration, issue reporting, and feature requests.~  
