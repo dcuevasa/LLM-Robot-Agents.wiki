@@ -7,7 +7,7 @@ https://github.com/dcuevasa/CooperativeGPT-ROS
 ```mermaid
 graph TD;
     subgraph LAA Architecture Integration
-        A1[LAA Architecture] -->|Code generation of abstracted functionality| B1[Task Module]
+        A1[LAA Architecture] -->|Command execution through langgraph tools| B1[Task Module]
     end
 
     subgraph ROS Noetic
